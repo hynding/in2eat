@@ -1,0 +1,25 @@
+title: Garlic Shrimp and Broccoli
+summary: A light one-pot dinner of shrimp, broccoli and red pepper with toasted sliced garlic and lemon.
+cuisine: american
+course: main
+diet: [pescatarian, gluten-free, dairy-free]
+tags: [one-pot, seafood, quick, healthy]
+servings: 4
+time: { prep: 10, cook: 12 }
+ingredients:
+  - items:
+      - { name: extra-virgin olive oil, quantity: 3, unit: tbsp, note: divided }
+      - { name: garlic, quantity: 6, unit: clove, note: "sliced, divided" }
+      - { name: small broccoli florets, quantity: 4, unit: cup }
+      - { name: red bell pepper, quantity: 0.5, unit: cup, note: diced }
+      - { name: salt, quantity: 0.5, unit: tsp, note: divided }
+      - { name: ground pepper, quantity: 0.5, unit: tsp, note: divided }
+      - { name: raw shrimp, quantity: 1, unit: lb, note: "peeled and deveined, 21-30 count" }
+      - { name: lemon juice, quantity: 2, unit: tsp, note: plus more to taste }
+steps:
+  - Heat 2 tablespoons oil in a large pot over medium heat. Cook half the garlic until it starts to brown, about 1 minute.
+  - Add the broccoli, bell pepper and 1/4 teaspoon each salt and pepper. Cover and cook, stirring once or twice (add a splash of water if dry), until tender, 3 to 5 minutes. Move to a bowl.
+  - Turn the heat to medium-high, add the remaining oil and garlic and cook 1 minute until starting to brown.
+  - Add the shrimp with the remaining salt and pepper and cook, stirring, until just cooked through, 3 to 5 minutes.
+  - Return the vegetables to the pot, add the lemon juice and toss. Taste and add more lemon if you like.
+updated: 2026-12-09

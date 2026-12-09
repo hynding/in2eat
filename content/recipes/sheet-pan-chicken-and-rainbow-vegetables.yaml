@@ -1,0 +1,33 @@
+title: Sheet Pan Chicken and Rainbow Vegetables
+summary: Chicken, sweet potato, broccoli, peppers and squash roasted on one pan with lemon, herbs and Parmesan.
+cuisine: american
+course: main
+diet: [gluten-free]
+tags: [sheet-pan, chicken, healthy, meal-prep]
+servings: 4
+time: { prep: 15, cook: 30 }
+ingredients:
+  - items:
+      - { name: sweet potato, quantity: 1, note: "medium, scrubbed and cut into 1/2-inch dice" }
+      - { name: extra-virgin olive oil, quantity: 3, unit: tbsp, note: divided }
+      - { name: kosher salt, quantity: 1.25, unit: tsp, note: divided }
+      - { name: black pepper, quantity: 0.75, unit: tsp, note: divided }
+      - { name: boneless skinless chicken breasts, quantity: 1.25, unit: lb, note: bite-size pieces }
+      - { name: broccoli, quantity: 1, note: "small head, cut into florets" }
+      - { name: red bell pepper, quantity: 1, note: 1/2-inch pieces }
+      - { name: zucchini, quantity: 1, note: halved lengthwise and sliced 1/2 inch thick }
+      - { name: yellow squash, quantity: 1, note: halved lengthwise and sliced 1/2 inch thick }
+      - { name: lemon, quantity: 1, note: zest and juice }
+      - { name: Italian seasoning, quantity: 2.5, unit: tsp }
+      - { name: garlic powder, quantity: 1, unit: tsp }
+      - { name: onion powder, quantity: 1, unit: tsp }
+      - { name: Parmesan, quantity: 0.25, unit: cup, note: freshly grated }
+steps:
+  - Heat the oven to 400°F with a rack in the center. Line a large rimmed baking sheet with foil and coat lightly with nonstick spray.
+  - Toss the sweet potato with 1 tablespoon oil and 1/4 teaspoon each salt and pepper. Spread on the pan and roast 10 minutes, until just starting to soften. Keep the bowl.
+  - In the same bowl, toss the chicken, broccoli, pepper, zucchini and squash with the remaining oil, lemon zest and juice, Italian seasoning, garlic and onion powders, and the remaining salt and pepper.
+  - Add everything to the pan with the sweet potatoes and spread it out evenly.
+  - Roast 15 to 20 minutes more, stirring once, until the chicken is cooked through and the vegetables are tender. Sprinkle with Parmesan and serve hot.
+  - Leftovers keep 4 days in the fridge or 3 months frozen. Reheat in a 350°F oven or the microwave.
+source: { name: Well Plated, url: "https://www.wellplated.com/sheet-pan-chicken-rainbow-vegetables/" }
+updated: 2026-12-09

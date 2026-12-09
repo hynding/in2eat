@@ -1,0 +1,28 @@
+title: Quick Chicken Piccata
+summary: Pounded chicken breasts in a bright lemon, caper and white wine butter sauce.
+cuisine: italian
+course: main
+tags: [skillet, chicken, quick]
+servings: 4
+time: { prep: 10, cook: 20 }
+ingredients:
+  - items:
+      - { name: boneless skinless chicken breast halves, quantity: 4 }
+      - { name: cayenne pepper, note: to taste }
+      - { name: salt and black pepper, note: to taste }
+      - { name: all-purpose flour, note: for dredging }
+      - { name: olive oil, quantity: 2, unit: tbsp }
+      - { name: capers, quantity: 1, unit: tbsp, note: drained }
+      - { name: white wine, quantity: 0.5, unit: cup }
+      - { name: fresh lemon juice, quantity: 0.25, unit: cup }
+      - { name: water, quantity: 0.25, unit: cup }
+      - { name: cold unsalted butter, quantity: 3, unit: tbsp, note: cut into 1/4-inch slices }
+      - { name: fresh Italian parsley, quantity: 2, unit: tbsp, note: chopped }
+steps:
+  - Pound the chicken between sheets of plastic to an even 1/2 inch.
+  - Season both sides with cayenne, salt and pepper, then dredge lightly in flour and shake off the excess.
+  - Heat the oil in a skillet over medium-high heat. Add the chicken, turn the heat to medium and cook until browned and cooked through, about 5 minutes per side. Set aside.
+  - Warm the capers in the pan for 30 seconds, pressing them lightly. Add the wine, scrape up the browned bits and boil until reduced by half, about 2 minutes.
+  - Stir in the lemon juice, water and butter and cook, stirring, until the sauce thickens, about 2 minutes. Turn the heat to low and stir in the parsley.
+  - Return the chicken to the pan for 1 to 2 minutes to heat through. Serve with the sauce spooned over.
+updated: 2026-12-09

@@ -1,0 +1,27 @@
+title: Banana Bread
+summary: A simple one-bowl loaf for using up very ripe bananas. No mixer needed.
+cuisine: american
+course: dessert
+diet: [vegetarian]
+tags: [baking, one-bowl, make-ahead]
+servings: 8
+time: { prep: 10, cook: 60 }
+ingredients:
+  - items:
+      - { name: ripe bananas, quantity: 3, note: "3 or 4, mashed" }
+      - { name: butter, quantity: 0.33, unit: cup, note: melted }
+      - { name: sugar, quantity: 1, unit: cup, note: can reduce to 3/4 cup }
+      - { name: egg, quantity: 1, note: beaten }
+      - { name: vanilla extract, quantity: 1, unit: tsp }
+      - { name: baking soda, quantity: 1, unit: tsp }
+      - { name: salt, note: a pinch }
+      - { name: all-purpose flour, quantity: 1.5, unit: cup }
+steps:
+  - Heat the oven to 350°F (175°C) and butter a 4x8 inch loaf pan.
+  - In a large bowl, stir the melted butter into the mashed bananas with a wooden spoon.
+  - Stir in the sugar, egg and vanilla.
+  - Sprinkle the baking soda and salt over the batter and mix them in.
+  - Add the flour last and mix just until combined.
+  - Pour into the pan and bake for about 1 hour.
+  - Cool on a rack, then turn out of the pan and slice.
+updated: 2026-12-09
