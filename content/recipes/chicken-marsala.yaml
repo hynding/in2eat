@@ -1,0 +1,29 @@
+title: Chicken Marsala
+summary: Thin seared chicken cutlets in a buttery mushroom and Marsala wine pan sauce.
+cuisine: italian
+course: main
+tags: [skillet, chicken, mushrooms]
+servings: 4
+time: { prep: 15, cook: 25 }
+ingredients:
+  - items:
+      - { name: mushrooms, quantity: 8, unit: oz, note: "baby bella, cremini or white button, thinly sliced" }
+      - { name: garlic, quantity: 3, unit: clove, note: minced }
+      - { name: all-purpose flour, quantity: 0.33, unit: cup }
+      - { name: boneless skinless chicken breasts, quantity: 1.5, unit: lb, note: about 3 medium }
+      - { name: kosher salt, quantity: 1.5, unit: tsp, note: divided }
+      - { name: black pepper, quantity: 0.5, unit: tsp, note: freshly ground }
+      - { name: unsalted butter, quantity: 4, unit: tbsp, note: divided }
+      - { name: olive oil, quantity: 2, unit: tbsp, note: divided }
+      - { name: Marsala wine, quantity: 0.67, unit: cup, note: preferably dry }
+      - { name: low-sodium chicken broth, quantity: 0.67, unit: cup }
+      - { name: fresh parsley, note: "finely chopped, optional, to garnish" }
+steps:
+  - Slice the mushrooms, mince the garlic and put the flour in a shallow dish.
+  - Butterfly the chicken breasts into thin cutlets and pound any thick pieces to an even 1/4 inch. Pat dry, season with 1 teaspoon salt and the pepper, and dredge in flour, shaking off the excess.
+  - Heat 1 tablespoon each of butter and oil in a 12-inch skillet over medium-high heat. Sear half the chicken until browned, 3 to 5 minutes per side, and set aside (it will finish cooking later). Repeat with another tablespoon each of butter and oil and the rest of the chicken.
+  - Melt 1 tablespoon butter in the pan and cook the mushrooms until tender and starting to brown, 4 to 5 minutes. Add the garlic for 30 seconds.
+  - Add the Marsala, broth and remaining 1/2 teaspoon salt, scraping up the browned bits, and bring to a simmer. Return the chicken and its juices and cook until the sauce thickens slightly and the chicken is just cooked through, 4 to 5 minutes.
+  - Off the heat, stir in the last tablespoon of butter. Garnish with parsley.
+  - "Make ahead: slice the mushrooms and butterfly the chicken up to a day early. Leftovers keep 4 days in the fridge."
+updated: 2026-12-09

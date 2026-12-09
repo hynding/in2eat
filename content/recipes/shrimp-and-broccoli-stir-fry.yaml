@@ -1,0 +1,34 @@
+title: Shrimp and Broccoli Stir Fry
+summary: Shrimp and broccoli in a glossy soy, ginger and garlic sauce. On the table in about 15 minutes.
+cuisine: chinese
+course: main
+diet: [pescatarian, dairy-free]
+tags: [stir-fry, seafood, quick]
+servings: 4
+time: { prep: 10, cook: 8 }
+ingredients:
+  - items:
+      - { name: olive oil, quantity: 1, unit: tbsp }
+      - { name: medium shrimp, quantity: 1.5, unit: lb, note: peeled and deveined }
+      - { name: broccoli florets, quantity: 24, unit: oz, note: about 5 cups }
+      - { name: green onion, quantity: 1, note: thinly sliced }
+      - { name: sesame seeds, quantity: 1, unit: tsp }
+  - group: Sauce
+    items:
+      - { name: reduced-sodium soy sauce, quantity: 3, unit: tbsp }
+      - { name: oyster sauce, quantity: 2, unit: tbsp }
+      - { name: rice wine vinegar, quantity: 1, unit: tbsp }
+      - { name: brown sugar, quantity: 1, unit: tbsp, note: packed }
+      - { name: fresh ginger, quantity: 1, unit: tbsp, note: grated }
+      - { name: garlic, quantity: 2, unit: clove, note: minced }
+      - { name: sesame oil, quantity: 1, unit: tsp }
+      - { name: cornstarch, quantity: 1, unit: tsp }
+      - { name: sriracha, quantity: 1, unit: tsp, note: optional }
+steps:
+  - Whisk all the sauce ingredients together in a small bowl and set aside.
+  - Heat the oil in a large skillet over medium-high heat. Cook the shrimp, stirring now and then, until pink, 2 to 3 minutes.
+  - Add the broccoli and stir-fry until tender, 2 to 3 minutes.
+  - Stir in the sauce and cook until it coats everything and thickens slightly, 1 to 2 minutes.
+  - Serve right away, topped with green onion and sesame seeds.
+source: { name: Damn Delicious, url: "https://damndelicious.net" }
+updated: 2026-12-09

@@ -1,0 +1,32 @@
+title: Garlic Chicken with Pan Gravy
+summary: Crisp-edged chicken bites tossed in garlic, parsley and butter, with a quick gravy made in the same skillet.
+cuisine: american
+course: main
+tags: [skillet, chicken, quick]
+servings: 4
+time: { prep: 10, cook: 20 }
+ingredients:
+  - group: Chicken
+    items:
+      - { name: boneless skinless chicken breasts, quantity: 21, unit: oz, note: "about 3 large, cut into 1 to 1.5 inch cubes" }
+      - { name: flour, quantity: 1, unit: tbsp }
+      - { name: salt, quantity: 0.5, unit: tsp }
+      - { name: black pepper, quantity: 0.5, unit: tsp, note: freshly ground }
+      - { name: olive oil, quantity: 2, unit: tbsp }
+      - { name: garlic, quantity: 1, unit: tbsp, note: chopped }
+      - { name: fresh parsley, quantity: 3, unit: tbsp, note: chopped }
+      - { name: unsalted butter, quantity: 2, unit: tbsp }
+      - { name: lemon, quantity: 1, note: "quartered, optional, to serve" }
+  - group: Gravy
+    items:
+      - { name: unsalted butter, quantity: 1, unit: tbsp }
+      - { name: flour, quantity: 1, unit: tbsp, note: heaping }
+      - { name: chicken broth, quantity: 1, unit: cup }
+steps:
+  - Pat the chicken dry and toss it with the flour, salt and pepper. Resist adding more flour; a light coating is all it needs.
+  - Heat the oil in a 12-inch skillet over high heat until very hot. Add the chicken in one layer and leave it for 4 to 5 minutes to build a crust, then turn and cook 3 to 5 minutes more.
+  - Mix the garlic and parsley. Add them to the pan with the butter and cook 1 minute, shaking the pan to coat the chicken. Lift the chicken onto a plate, leaving the browned bits behind.
+  - "For the gravy: pour off all but about 1 tablespoon of fat. Melt the butter over medium heat, stir in the flour and cook for a minute."
+  - Slowly whisk in the broth, then simmer over medium-high heat, stirring, until thickened. Spoon over the chicken and serve with lemon wedges.
+  - "Gluten-free option: toss the chicken in 1 tablespoon cornstarch instead of flour, and thicken the gravy with 1 teaspoon cornstarch or 1/8 teaspoon xanthan gum."
+updated: 2026-12-09

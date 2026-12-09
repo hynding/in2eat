@@ -1,0 +1,36 @@
+title: Sheet Pan Chicken Shawarma
+summary: Warmly spiced chicken thighs and onions roasted hot and fast, piled into pitas with lemony yogurt sauce.
+cuisine: middle-eastern
+course: main
+tags: [sheet-pan, chicken, quick]
+servings: 4
+time: { prep: 10, cook: 15 }
+ingredients:
+  - group: Chicken
+    items:
+      - { name: olive oil, quantity: 2, unit: tbsp }
+      - { name: ground cumin, quantity: 1, unit: tsp }
+      - { name: ground cinnamon, quantity: 0.5, unit: tsp }
+      - { name: ground allspice, quantity: 0.25, unit: tsp }
+      - { name: ground cardamom, quantity: 0.25, unit: tsp }
+      - { name: ground turmeric, quantity: 0.25, unit: tsp }
+      - { name: garlic, quantity: 2, unit: clove, note: grated }
+      - { name: kosher salt, quantity: 2, unit: tsp }
+      - { name: black pepper, note: to taste }
+      - { name: boneless skinless chicken thighs, quantity: 1, unit: lb, note: sliced 1 inch thick }
+      - { name: onion, quantity: 1, note: "medium, halved and cut into 1-inch half-moons" }
+  - group: To serve
+    items:
+      - { name: full-fat Greek yogurt, quantity: 0.5, unit: cup }
+      - { name: lemon, quantity: 0.5, note: juiced }
+      - { name: pita bread, quantity: 4 }
+      - { name: dill pickle spears, quantity: 3, note: chopped }
+      - { name: Roma tomato, quantity: 1, note: chopped }
+      - { name: shredded lettuce, quantity: 1, unit: cup }
+steps:
+  - Heat the oven to 450°F.
+  - In a large bowl, mix the oil, spices, garlic, salt and plenty of pepper. Toss in the chicken and onion until coated.
+  - Spread in a single layer on a sheet pan without overlapping and roast until the chicken is cooked and the onions are lightly caramelized, about 15 minutes.
+  - Meanwhile, stir the yogurt with the lemon juice and some pepper. Warm the pitas for 30 to 60 seconds in the microwave.
+  - Spread the yogurt sauce on the pitas, top with chicken and onions, then pickles, tomato and lettuce.
+updated: 2026-12-09
