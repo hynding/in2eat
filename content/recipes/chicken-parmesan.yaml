@@ -1,0 +1,32 @@
+title: Chicken Parmesan
+summary: Crisp breaded chicken cutlets baked under marinara and melted mozzarella, served with spaghetti or on a roll.
+cuisine: italian
+course: main
+tags: [chicken, baked, comfort-food, cheese]
+servings: 4
+time: { prep: 20, cook: 25 }
+ingredients:
+  - group: Chicken
+    items:
+      - { name: boneless skinless chicken breasts, quantity: 2, note: about 1 1/2 lb }
+      - { name: kosher salt, quantity: 1, unit: tsp }
+      - { name: black pepper, quantity: 0.5, unit: tsp }
+      - { name: all-purpose flour, quantity: 0.5, unit: cup }
+      - { name: eggs, quantity: 2 }
+      - { name: panko breadcrumbs, quantity: 1, unit: cup }
+      - { name: Parmesan, quantity: 0.5, unit: cup, note: finely grated }
+      - { name: dried oregano, quantity: 1, unit: tsp }
+      - { name: olive oil, quantity: 0.33, unit: cup, note: for frying }
+  - group: Topping
+    items:
+      - { name: marinara sauce, quantity: 1.5, unit: cup }
+      - { name: mozzarella, quantity: 6, unit: oz, note: shredded or sliced }
+      - { name: fresh basil, note: torn, to garnish }
+steps:
+  - Heat the oven to 425°F (220°C).
+  - Slice each chicken breast in half horizontally to make 4 thin cutlets and pound them to an even 1/2 inch. Season with the salt and pepper.
+  - Set up three shallow dishes - flour in one, beaten eggs in the next, and the panko mixed with Parmesan and oregano in the last. Coat each cutlet in flour, then egg, then the crumbs, pressing so they stick.
+  - Heat the oil in a large skillet over medium-high heat. Fry the cutlets until golden, about 3 minutes per side, then move them to a baking dish or sheet.
+  - Spoon the marinara over the cutlets and top with the mozzarella.
+  - Bake until the cheese is bubbling and the chicken reaches 165°F (74°C), 10 to 15 minutes. Finish with basil and serve with pasta or a salad.
+updated: 2026-12-16

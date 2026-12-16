@@ -1,0 +1,39 @@
+title: Classic Beef Chili
+summary: A hearty pot of beef and bean chili with warm spices, simmered until thick. Great for a crowd.
+cuisine: american
+course: main
+tags: [one-pot, beef, beans, make-ahead]
+diet: [gluten-free, dairy-free]
+servings: 6
+time: { prep: 15, cook: 75 }
+ingredients:
+  - items:
+      - { name: olive oil, quantity: 1, unit: tbsp }
+      - { name: yellow onion, quantity: 1, note: diced }
+      - { name: green bell pepper, quantity: 1, note: diced }
+      - { name: jalapeño, quantity: 1, note: "seeded and minced, optional" }
+      - { name: garlic, quantity: 4, unit: clove, note: minced }
+      - { name: ground beef, quantity: 2, unit: lb, note: 85/15 }
+      - { name: chili powder, quantity: 3, unit: tbsp }
+      - { name: ground cumin, quantity: 1, unit: tbsp }
+      - { name: dried oregano, quantity: 2, unit: tsp }
+      - { name: smoked paprika, quantity: 1, unit: tsp }
+      - { name: kosher salt, quantity: 2, unit: tsp, note: plus more to taste }
+      - { name: tomato paste, quantity: 2, unit: tbsp }
+      - { name: crushed tomatoes, quantity: 28, unit: oz, note: one can }
+      - { name: kidney beans, quantity: 15, unit: oz, note: "one can, drained and rinsed" }
+      - { name: pinto or black beans, quantity: 15, unit: oz, note: "one can, drained and rinsed" }
+      - { name: beef broth, quantity: 1, unit: cup }
+  - group: To serve
+    items:
+      - { name: shredded cheddar, note: optional }
+      - { name: sour cream, note: optional }
+      - { name: green onions, note: sliced }
+steps:
+  - Heat the oil in a large pot over medium-high heat. Cook the onion, bell pepper and jalapeño until soft, about 6 minutes, then add the garlic for 30 seconds.
+  - Add the beef and cook, breaking it up, until browned. Drain off excess fat if you like.
+  - Stir in the spices, salt and tomato paste and cook for 1 to 2 minutes until fragrant.
+  - Add the tomatoes, beans and broth. Bring to a boil, then lower the heat, partly cover and simmer for about 1 hour, stirring occasionally, until thick.
+  - Taste for salt and spice and serve with the toppings. Skip the cheese and sour cream to keep it dairy-free.
+  - "Make ahead: chili keeps 4 days in the fridge and freezes well."
+updated: 2026-12-16

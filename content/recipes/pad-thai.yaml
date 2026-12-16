@@ -1,0 +1,37 @@
+title: Pad Thai
+summary: Stir-fried rice noodles with shrimp, egg, bean sprouts and peanuts in a sweet, sour and savory tamarind sauce.
+cuisine: thai
+course: main
+tags: [noodles, stir-fry, shrimp]
+diet: [pescatarian, dairy-free]
+servings: 2
+time: { prep: 25, cook: 10 }
+ingredients:
+  - group: Sauce
+    items:
+      - { name: tamarind concentrate, quantity: 3, unit: tbsp }
+      - { name: fish sauce, quantity: 2, unit: tbsp }
+      - { name: palm or brown sugar, quantity: 2.5, unit: tbsp }
+      - { name: sriracha or chili flakes, quantity: 1, unit: tsp, note: to taste }
+  - group: Noodles
+    items:
+      - { name: dried flat rice noodles, quantity: 6, unit: oz, note: about 1/4 inch wide }
+      - { name: neutral oil, quantity: 3, unit: tbsp, note: divided }
+      - { name: shrimp, quantity: 8, unit: oz, note: peeled and deveined }
+      - { name: shallot, quantity: 1, note: thinly sliced }
+      - { name: garlic, quantity: 2, unit: clove, note: minced }
+      - { name: eggs, quantity: 2 }
+      - { name: bean sprouts, quantity: 1, unit: cup }
+      - { name: garlic chives or green onions, quantity: 4, note: cut into 2-inch lengths }
+  - group: To serve
+    items:
+      - { name: roasted peanuts, quantity: 0.25, unit: cup, note: chopped }
+      - { name: lime, note: cut into wedges }
+steps:
+  - Soak the noodles in warm tap water until pliable but still firm, 20 to 30 minutes, then drain. Meanwhile, stir the sauce ingredients together until the sugar dissolves.
+  - Heat 1 tablespoon oil in a wok or large skillet over high heat. Sear the shrimp until pink, about 1 minute per side, and set aside.
+  - Add another tablespoon of oil and fry the shallot and garlic for 30 seconds. Push them aside, crack in the eggs and scramble until just set.
+  - Add the last tablespoon of oil and the noodles and toss for a minute. Pour in the sauce and keep tossing until the noodles absorb it and turn tender, 2 to 3 minutes. Add a splash of water if they stick or still feel firm.
+  - Return the shrimp and add the bean sprouts and chives. Toss for 30 seconds more.
+  - Serve topped with peanuts and lime wedges. Swap the shrimp for firm tofu and the fish sauce for soy sauce to make it vegetarian.
+updated: 2026-12-16

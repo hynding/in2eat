@@ -1,0 +1,24 @@
+title: Classic Guacamole
+summary: Chunky avocado dip with lime, onion, cilantro and jalapeño. Ready in 10 minutes.
+cuisine: mexican
+course: snack
+tags: [dip, no-cook, quick, avocado]
+diet: [vegan, gluten-free]
+servings: 4
+time: { prep: 10, cook: 0 }
+ingredients:
+  - items:
+      - { name: ripe avocados, quantity: 3 }
+      - { name: lime juice, quantity: 2, unit: tbsp, note: about 1 lime }
+      - { name: white onion, quantity: 0.25, unit: cup, note: finely diced }
+      - { name: jalapeño or serrano, quantity: 1, note: "seeded and minced" }
+      - { name: fresh cilantro, quantity: 0.25, unit: cup, note: chopped }
+      - { name: Roma tomato, quantity: 1, note: "seeded and diced, optional" }
+      - { name: kosher salt, quantity: 0.75, unit: tsp, note: plus more to taste }
+      - { name: tortilla chips, note: to serve }
+steps:
+  - In a bowl, stir the onion, chili and salt into the lime juice and let it sit for a few minutes to mellow the onion.
+  - Halve and pit the avocados and scoop them into the bowl. Mash with a fork, leaving it as chunky as you like.
+  - Fold in the cilantro and tomato. Taste and add more salt or lime.
+  - Serve right away with chips. To store, press plastic wrap directly onto the surface and refrigerate for up to a day.
+updated: 2026-12-16

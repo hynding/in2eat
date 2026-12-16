@@ -1,0 +1,38 @@
+title: Spaghetti Bolognese
+summary: A slow-simmered beef and pork ragù with soffritto, wine and a splash of milk, tossed with spaghetti.
+cuisine: italian
+course: main
+tags: [pasta, beef, slow-cooked, make-ahead]
+servings: 6
+time: { prep: 20, cook: 120 }
+ingredients:
+  - group: Sauce
+    items:
+      - { name: olive oil, quantity: 2, unit: tbsp }
+      - { name: unsalted butter, quantity: 2, unit: tbsp }
+      - { name: yellow onion, quantity: 1, note: finely diced }
+      - { name: carrot, quantity: 1, note: finely diced }
+      - { name: celery, quantity: 1, unit: stalk, note: finely diced }
+      - { name: garlic, quantity: 2, unit: clove, note: minced }
+      - { name: ground beef, quantity: 1, unit: lb, note: 80/20 }
+      - { name: ground pork, quantity: 0.5, unit: lb }
+      - { name: kosher salt, quantity: 1.5, unit: tsp, note: plus more to taste }
+      - { name: black pepper, quantity: 0.5, unit: tsp }
+      - { name: whole milk, quantity: 0.5, unit: cup }
+      - { name: dry white or red wine, quantity: 0.75, unit: cup }
+      - { name: tomato paste, quantity: 2, unit: tbsp }
+      - { name: crushed tomatoes, quantity: 28, unit: oz, note: one can }
+      - { name: bay leaf, quantity: 1 }
+  - group: To serve
+    items:
+      - { name: spaghetti, quantity: 1, unit: lb }
+      - { name: Parmesan, note: finely grated }
+steps:
+  - Warm the oil and butter in a heavy pot over medium heat. Cook the onion, carrot and celery with a pinch of salt until soft and sweet, about 10 minutes. Add the garlic for 30 seconds.
+  - Raise the heat to medium-high, add the beef and pork with the salt and pepper, and cook, breaking the meat up, until it loses its pink color.
+  - Pour in the milk and simmer until it has mostly evaporated. Add the wine and simmer until it has mostly evaporated too.
+  - Stir in the tomato paste for a minute, then the crushed tomatoes and bay leaf. Bring to a bare simmer, partly cover and cook for at least 1 1/2 hours, stirring now and then and adding a splash of water if it gets too thick.
+  - Cook the spaghetti in well-salted boiling water until just al dente. Reserve a cup of the pasta water and drain.
+  - Discard the bay leaf, taste the sauce for salt, then toss the spaghetti with about two thirds of the sauce and a little pasta water until glossy. Top with the rest of the sauce and plenty of Parmesan.
+  - "Make ahead: the sauce tastes even better the next day and freezes for up to 3 months."
+updated: 2026-12-16
