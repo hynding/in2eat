@@ -1,0 +1,33 @@
+title: Baked Mac and Cheese
+summary: Elbow pasta in a creamy cheddar sauce, finished in the oven under a crunchy buttered crumb topping.
+cuisine: american
+course: main
+tags: [pasta, cheese, baked, comfort-food]
+diet: [vegetarian]
+servings: 6
+time: { prep: 15, cook: 35 }
+ingredients:
+  - group: Pasta and sauce
+    items:
+      - { name: elbow macaroni, quantity: 1, unit: lb }
+      - { name: unsalted butter, quantity: 4, unit: tbsp }
+      - { name: all-purpose flour, quantity: 0.25, unit: cup }
+      - { name: whole milk, quantity: 3, unit: cup, note: warmed }
+      - { name: sharp cheddar, quantity: 12, unit: oz, note: freshly grated }
+      - { name: Gruyère or Monterey Jack, quantity: 4, unit: oz, note: freshly grated }
+      - { name: Dijon or dry mustard, quantity: 1, unit: tsp }
+      - { name: kosher salt, quantity: 1, unit: tsp }
+      - { name: black pepper, quantity: 0.5, unit: tsp }
+      - { name: smoked paprika, note: a pinch }
+  - group: Topping
+    items:
+      - { name: panko breadcrumbs, quantity: 0.75, unit: cup }
+      - { name: unsalted butter, quantity: 2, unit: tbsp, note: melted }
+steps:
+  - Heat the oven to 375°F (190°C) and butter a 9x13 inch baking dish.
+  - Boil the macaroni in salted water for 2 minutes less than the package says. Drain.
+  - Melt the butter in a large pot over medium heat, whisk in the flour and cook for a minute. Slowly whisk in the warm milk and simmer, whisking, until it thickens enough to coat a spoon, 5 to 7 minutes.
+  - Off the heat, stir in the cheeses a handful at a time, then the mustard, salt, pepper and paprika.
+  - Fold in the pasta and pour it into the dish.
+  - Toss the panko with the melted butter, scatter it over the top and bake until bubbling and golden, about 20 minutes. Rest 5 minutes before serving.
+updated: 2026-12-16

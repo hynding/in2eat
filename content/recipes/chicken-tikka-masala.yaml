@@ -1,0 +1,38 @@
+title: Chicken Tikka Masala
+summary: Yogurt-marinated chicken, charred and simmered in a spiced, creamy tomato sauce. Serve with rice or naan.
+cuisine: indian
+course: main
+tags: [chicken, curry, comfort-food]
+diet: [gluten-free]
+servings: 4
+time: { prep: 20, cook: 40 }
+ingredients:
+  - group: Marinade
+    items:
+      - { name: boneless skinless chicken thighs, quantity: 1.5, unit: lb, note: cut into bite-size pieces }
+      - { name: plain whole-milk yogurt, quantity: 0.5, unit: cup }
+      - { name: garam masala, quantity: 2, unit: tsp }
+      - { name: ground cumin, quantity: 1, unit: tsp }
+      - { name: kosher salt, quantity: 1, unit: tsp }
+      - { name: lemon juice, quantity: 1, unit: tbsp }
+  - group: Sauce
+    items:
+      - { name: butter or ghee, quantity: 3, unit: tbsp }
+      - { name: yellow onion, quantity: 1, note: finely diced }
+      - { name: garlic, quantity: 4, unit: clove, note: minced }
+      - { name: fresh ginger, quantity: 1, unit: tbsp, note: grated }
+      - { name: garam masala, quantity: 2, unit: tsp }
+      - { name: ground coriander, quantity: 1, unit: tsp }
+      - { name: ground turmeric, quantity: 0.5, unit: tsp }
+      - { name: Kashmiri chili powder or paprika, quantity: 1, unit: tsp }
+      - { name: crushed tomatoes, quantity: 14, unit: oz, note: one can }
+      - { name: heavy cream, quantity: 0.75, unit: cup }
+      - { name: kosher salt, quantity: 0.5, unit: tsp, note: plus more to taste }
+      - { name: fresh cilantro, note: chopped, to garnish }
+steps:
+  - Mix the chicken with all the marinade ingredients. Marinate for at least 20 minutes, or up to overnight in the fridge.
+  - Heat the broiler with a rack near the top. Spread the chicken on a foil-lined sheet and broil until charred in spots and just cooked through, 8 to 10 minutes, turning once.
+  - Meanwhile, melt the butter in a large pan over medium heat and cook the onion until golden, about 8 minutes. Add the garlic and ginger for a minute, then the dry spices for 30 seconds until fragrant.
+  - Add the tomatoes and salt and simmer for 10 minutes, until thick. Blend smooth with a stick blender if you like.
+  - Stir in the cream and the chicken with any juices and simmer for 5 minutes. Taste for salt and garnish with cilantro.
+updated: 2026-12-16

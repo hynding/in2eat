@@ -1,0 +1,29 @@
+title: Chocolate Chip Cookies
+summary: Chewy-centered, crisp-edged cookies with brown butter flavor and plenty of chocolate.
+cuisine: american
+course: dessert
+tags: [baking, cookies, chocolate]
+diet: [vegetarian]
+servings: 24
+time: { prep: 20, cook: 12 }
+ingredients:
+  - items:
+      - { name: unsalted butter, quantity: 1, unit: cup, note: "2 sticks, softened" }
+      - { name: light brown sugar, quantity: 1, unit: cup, note: packed }
+      - { name: granulated sugar, quantity: 0.5, unit: cup }
+      - { name: eggs, quantity: 2, note: room temperature }
+      - { name: vanilla extract, quantity: 2, unit: tsp }
+      - { name: all-purpose flour, quantity: 2.25, unit: cup }
+      - { name: baking soda, quantity: 1, unit: tsp }
+      - { name: kosher salt, quantity: 1, unit: tsp }
+      - { name: semisweet chocolate chips, quantity: 2, unit: cup }
+      - { name: flaky sea salt, note: "to finish, optional" }
+steps:
+  - Heat the oven to 375°F (190°C) and line two baking sheets with parchment.
+  - Beat the butter and both sugars until light and fluffy, about 3 minutes. Beat in the eggs one at a time, then the vanilla.
+  - Whisk the flour, baking soda and salt together, then mix them into the butter on low speed just until combined. Fold in the chocolate chips.
+  - Scoop rounded 2-tablespoon balls onto the sheets, about 2 inches apart. For thicker cookies, chill the dough for 30 minutes first.
+  - Bake until the edges are golden but the centers still look soft, 10 to 12 minutes. Sprinkle with flaky salt if you like.
+  - Cool on the sheet for 5 minutes, then move to a rack.
+  - "Make ahead: scooped dough balls freeze for up to 3 months. Bake from frozen, adding 1 to 2 minutes."
+updated: 2026-12-16

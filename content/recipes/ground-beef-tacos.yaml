@@ -1,0 +1,40 @@
+title: Ground Beef Tacos
+summary: Weeknight tacos with a homemade spice blend, served in warm tortillas with your favorite toppings.
+cuisine: mexican
+course: main
+tags: [tacos, beef, weeknight, quick]
+servings: 4
+time: { prep: 10, cook: 15 }
+ingredients:
+  - group: Taco seasoning
+    items:
+      - { name: chili powder, quantity: 1, unit: tbsp }
+      - { name: ground cumin, quantity: 2, unit: tsp }
+      - { name: smoked paprika, quantity: 1, unit: tsp }
+      - { name: garlic powder, quantity: 1, unit: tsp }
+      - { name: onion powder, quantity: 0.5, unit: tsp }
+      - { name: dried oregano, quantity: 0.5, unit: tsp }
+      - { name: kosher salt, quantity: 1, unit: tsp }
+  - group: Filling
+    items:
+      - { name: olive oil, quantity: 1, unit: tbsp }
+      - { name: yellow onion, quantity: 0.5, note: finely diced }
+      - { name: ground beef, quantity: 1, unit: lb }
+      - { name: tomato paste, quantity: 1, unit: tbsp }
+      - { name: water, quantity: 0.5, unit: cup }
+  - group: To serve
+    items:
+      - { name: corn or flour tortillas, quantity: 8, note: small }
+      - { name: shredded lettuce }
+      - { name: cheddar or cotija, note: shredded or crumbled }
+      - { name: tomatoes, note: diced }
+      - { name: sour cream }
+      - { name: lime, note: cut into wedges }
+steps:
+  - Stir the seasoning spices together in a small bowl.
+  - Heat the oil in a skillet over medium-high heat and cook the onion until soft, about 4 minutes.
+  - Add the beef and cook, breaking it up, until browned. Spoon off most of the fat.
+  - Stir in the seasoning and tomato paste for a minute, then add the water and simmer until saucy and thick, about 5 minutes.
+  - Warm the tortillas in a dry skillet or wrapped in foil in the oven.
+  - Fill the tortillas with the beef and pile on the toppings. Serve with lime wedges.
+updated: 2026-12-16
