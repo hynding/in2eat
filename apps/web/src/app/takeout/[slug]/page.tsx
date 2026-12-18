@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageMetadata } from "@/shared/lib/site";
 import { FavoriteButton } from "@/domains/settings/components/FavoriteButton";
 import { SuggestEdit } from "@/domains/submissions/components/SuggestEdit";
 import { findEntry, listEntries, slugParams } from "@/domains/content/repository";
@@ -14,7 +15,9 @@ export const generateStaticParams = slugParams("takeout");
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const place = findEntry("takeout", (await params).slug);
-  return place ? { title: place.title, description: place.summary } : {};
+  return place
+    ? pageMetadata({ title: place.title, description: place.summary, path: `/takeout/${place.slug}/`, type: "article", image: place.image })
+    : {};
 }
 
 export default async function TakeoutPlacePage({ params }: Props) {

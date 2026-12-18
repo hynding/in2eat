@@ -13,7 +13,8 @@
   border: 1px solid color-mix(in srgb, var(--chip-color) 35%, transparent);
   border-radius: var(--radius-pill);
   background: color-mix(in srgb, var(--chip-color) 10%, transparent);
-  color: var(--chip-color);
+  /* Nudged toward the body text colour so small chip text clears WCAG AA 4.5:1 on its tinted fill. */
+  color: color-mix(in srgb, var(--chip-color) 80%, var(--color-text));
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
   white-space: nowrap;

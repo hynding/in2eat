@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { DeliveryCard } from "@/domains/delivery/components/DeliveryCard";
 import { getContent } from "@/domains/content/repository";
 import { RecipeCard } from "@/domains/recipes/components/RecipeCard";
@@ -5,6 +6,9 @@ import { TakeoutCard } from "@/domains/takeout/components/TakeoutCard";
 import { CardGrid } from "@/shared/ui/Card";
 import { PageHeader } from "@/shared/ui/PageHeader";
 import { Section } from "@/shared/ui/Section";
+import { pageMetadata } from "@/shared/lib/site";
+
+export const metadata: Metadata = pageMetadata({ path: "/" });
 
 const FEATURED = 3;
 

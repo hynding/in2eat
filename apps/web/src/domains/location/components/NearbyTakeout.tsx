@@ -25,7 +25,7 @@ export function NearbyTakeout({ places }: { readonly places: readonly Entry<"tak
     <>
       <LocationPicker />
       <MapView markers={markers} label="Map of takeout places" />
-      <CardGrid>
+      <CardGrid heading="Takeout places">
         {ordered.map(({ item, km }) => (
           <TakeoutCard
             key={item.slug}

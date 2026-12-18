@@ -29,11 +29,17 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # Project pages are served under /<repo>. With a custom domain, set the
-      # repository variable CUSTOM_DOMAIN to any value to serve from the root.
-      - name: Choose base path
+      # repository variable CUSTOM_DOMAIN to the domain (e.g. in2eat.example) to
+      # serve from the root; it also becomes the origin for canonical links and the sitemap.
+      - name: Choose base path and origin
         run: |
-          if [ -n "${{ vars.CUSTOM_DOMAIN }}" ]; then base=""; else base="/${{ github.event.repository.name }}"; fi
+          if [ -n "${{ vars.CUSTOM_DOMAIN }}" ]; then
+            base=""; origin="https://${{ vars.CUSTOM_DOMAIN }}"
+          else
+            base="/${{ github.event.repository.name }}"; origin="https://${{ github.repository_owner }}.github.io"
+          fi
           echo "NEXT_PUBLIC_BASE_PATH=$base" >> "$GITHUB_ENV"
+          echo "NEXT_PUBLIC_SITE_ORIGIN=$origin" >> "$GITHUB_ENV"
       - run: pnpm build
       - uses: actions/upload-pages-artifact@v3
         with:

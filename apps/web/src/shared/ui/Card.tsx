@@ -24,6 +24,19 @@ export function Card({ href, title, eyebrow, children, footer, accent }: CardPro
   );
 }
 
-export function CardGrid({ children }: { readonly children: React.ReactNode }) {
-  return <div className={styles.grid}>{children}</div>;
+interface CardGridProps {
+  readonly children: React.ReactNode;
+  /** Screen-reader heading for a grid that sits straight under the page h1, so card h3s don't skip a level. */
+  readonly heading?: string;
+}
+
+export function CardGrid({ children, heading }: CardGridProps) {
+  const grid = <div className={styles.grid}>{children}</div>;
+  if (!heading) return grid;
+  return (
+    <>
+      <h2 className="visually-hidden">{heading}</h2>
+      {grid}
+    </>
+  );
 }
