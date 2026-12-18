@@ -4,14 +4,20 @@ import { HeaderSearch } from "@/domains/search/components/HeaderSearch";
 import { AccountSyncProvider } from "@/domains/settings/components/AccountSync";
 import { SettingsProvider } from "@/domains/settings/components/SettingsProvider";
 import { withBasePath } from "@/shared/lib/base-path";
+import { pageMetadata, siteDescription } from "@/shared/lib/site";
 import { ServiceWorkerRegistration } from "@/shared/pwa/ServiceWorkerRegistration";
 import { themeBootstrapScript } from "@/shared/pwa/theme-script";
 import { SiteHeader } from "@/shared/ui/SiteHeader";
 import "./globals.css";
 
+const siteMetadata = pageMetadata({ path: "/" });
+
 export const metadata: Metadata = {
+  // Share-preview defaults; each indexable page sets its own canonical link via pageMetadata().
+  openGraph: siteMetadata.openGraph,
+  twitter: siteMetadata.twitter,
   title: { default: "In2Eat", template: "%s · In2Eat" },
-  description: "Recipes to cook, takeout menus nearby, and delivery services that reach you.",
+  description: siteDescription,
   applicationName: "In2Eat",
   icons: { icon: withBasePath("/icons/icon.svg"), apple: withBasePath("/icons/apple-touch-icon.png") },
   appleWebApp: { capable: true, title: "In2Eat", statusBarStyle: "default" },

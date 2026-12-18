@@ -21,7 +21,7 @@ export function SearchResults({ result, query }: { readonly result: SearchResult
         {pluralize(result.total, "result")}
         {result.relaxed && " matching some of your words"}
       </p>
-      <CardGrid>
+      <CardGrid heading="Results">
         {result.hits.map(({ document }) => {
           const kind = kindLabels[document.kind] ?? { label: document.kind, tone: "recipe" as const };
           return (

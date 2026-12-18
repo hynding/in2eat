@@ -26,6 +26,7 @@ pnpm validate:content  # check every YAML file against its schema
 
 | Variable | Purpose |
 | --- | --- |
+| `NEXT_PUBLIC_SITE_ORIGIN` | Public origin for canonical links, share previews and the sitemap (default `https://hynding.github.io`) |
 | `NEXT_PUBLIC_BASE_PATH` | Path prefix when served from a sub-path, e.g. `/in2eat` on GitHub Pages |
 | `NEXT_PUBLIC_GITHUB_REPO` | `owner/name` that submissions open issues and pull requests against (default `hynding/in2eat`) |
 | `NEXT_PUBLIC_GOOGLE_CLIENT_ID` | Enables Google sign-in and Drive settings sync |

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageMetadata } from "@/shared/lib/site";
 import { FavoriteButton } from "@/domains/settings/components/FavoriteButton";
 import { SuggestEdit } from "@/domains/submissions/components/SuggestEdit";
 import { findEntry, listEntries, slugParams } from "@/domains/content/repository";
@@ -14,7 +15,9 @@ export const generateStaticParams = slugParams("delivery");
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = findEntry("delivery", (await params).slug);
-  return service ? { title: service.title, description: service.summary } : {};
+  return service
+    ? pageMetadata({ title: service.title, description: service.summary, path: `/delivery/${service.slug}/`, type: "article", image: service.image })
+    : {};
 }
 
 export default async function DeliveryServicePage({ params }: Props) {

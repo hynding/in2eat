@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/shared/lib/site";
 import { EntryForm } from "@/domains/submissions/components/EntryForm";
 import { RequestForm } from "@/domains/submissions/components/RequestForm";
 import styles from "@/domains/submissions/components/Submit.module.css";
 import { PageHeader } from "@/shared/ui/PageHeader";
 
-export const metadata: Metadata = { title: "Contribute" };
+export const metadata: Metadata = pageMetadata({ title: "Contribute", path: "/submit/" });
 
 export default function SubmitPage() {
   return (

@@ -16,7 +16,7 @@ export function DeliveryNearYou({ services }: { readonly services: readonly Entr
     return (
       <>
         <LocationPicker />
-        <CardGrid>{services.map((s) => <DeliveryCard key={s.slug} service={s} />)}</CardGrid>
+        <CardGrid heading="Delivery services">{services.map((s) => <DeliveryCard key={s.slug} service={s} />)}</CardGrid>
       </>
     );
   }
