@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Recipe } from "@in2eat/content-schema";
+import { pluralize } from "@/shared/lib/format";
 import { formatQuantity, scaleQuantity } from "../lib/quantity";
 import styles from "./RecipeDetail.module.css";
 
@@ -22,7 +23,7 @@ export function Ingredients({ groups, servings: baseServings }: IngredientsProps
         <h2 id="ingredients-heading">Ingredients</h2>
         <div className={styles.stepper} role="group" aria-label="Servings">
           <button type="button" onClick={() => setServings((s) => Math.max(1, s - 1))} aria-label="Fewer servings">−</button>
-          <output aria-live="polite">{servings} servings</output>
+          <output aria-live="polite">{pluralize(servings, "serving")}</output>
           <button type="button" onClick={() => setServings((s) => s + 1)} aria-label="More servings">+</button>
         </div>
       </div>

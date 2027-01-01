@@ -1,0 +1,23 @@
+title: Margarita
+summary: "Tequila, orange liqueur and fresh lime, shaken hard and served up with a half salt rim."
+cuisine: mexican
+course: cocktail
+tags: [tequila, citrus, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: 100% agave tequila, quantity: 1.75, unit: oz }
+      - { name: triple sec, quantity: 0.75, unit: oz }
+      - { name: lime juice, quantity: 0.5, unit: oz, note: "freshly squeezed" }
+      - { name: salt, note: "for the rim, optional" }
+      - { name: ice }
+steps:
+  - "For a salt rim, run a cut lime around half the edge of a chilled cocktail glass and dip it in salt."
+  - "Shake the tequila, triple sec and lime juice hard with ice until the shaker is frosty."
+  - "Strain into the glass."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/margarita/
+updated: 2027-01-01

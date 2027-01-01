@@ -1,0 +1,24 @@
+title: Paloma
+summary: "Tequila and pink grapefruit soda with lime and a pinch of salt."
+cuisine: mexican
+course: cocktail
+tags: [tequila, grapefruit, highball, no-shaker]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: 100% agave tequila, quantity: 1.75, unit: oz }
+      - { name: lime juice, quantity: 1, unit: tsp, note: "freshly squeezed" }
+      - { name: salt, quantity: 1, unit: pinch }
+      - { name: pink grapefruit soda, quantity: 3.5, unit: oz, note: "chilled" }
+      - { name: ice }
+      - { name: lime slice, quantity: 1, note: "to garnish" }
+steps:
+  - "Pour the tequila and lime juice into a highball glass."
+  - "Add ice and the pinch of salt, then top with the grapefruit soda."
+  - "Stir gently and garnish with the lime slice."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/paloma/
+updated: 2027-01-01

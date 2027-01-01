@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { splitCocktails } from "./categories";
 import { formatQuantity, scaleQuantity } from "./quantity";
 import { formatMinutes } from "./time";
 
@@ -10,6 +11,15 @@ describe("formatQuantity", () => {
 
 describe("scaleQuantity", () => {
   it("scales linearly with servings", () => expect(scaleQuantity(200, 4, 6)).toBe(300));
+});
+
+describe("splitCocktails", () => {
+  it("separates cocktails from dishes and other drinks, in order", () => {
+    const recipes = (["main", "cocktail", "drink", "cocktail"] as const).map((course, id) => ({ id, course }));
+    const { dishes, cocktails } = splitCocktails(recipes);
+    expect(dishes.map((r) => r.id)).toEqual([0, 2]);
+    expect(cocktails.map((r) => r.id)).toEqual([1, 3]);
+  });
 });
 
 describe("formatMinutes", () => {

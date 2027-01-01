@@ -1,0 +1,21 @@
+title: Bellini
+summary: "White peach purée and chilled prosecco. A two-ingredient aperitif from Venice."
+cuisine: italian
+course: cocktail
+tags: [sparkling, peach, brunch, aperitif]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: prosecco, quantity: 3.5, unit: oz, note: "well chilled" }
+      - { name: white peach purée, quantity: 1.75, unit: oz, note: "chilled" }
+      - { name: ice }
+steps:
+  - "Put the peach purée in a mixing glass with a little ice."
+  - "Pour in the prosecco slowly, since it foams up, and stir gently."
+  - "Strain into a chilled flute."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/bellini/
+updated: 2027-01-01

@@ -1,0 +1,23 @@
+title: Moscow Mule
+summary: "Vodka, lime and spicy ginger beer, served ice cold in a copper mug."
+course: cocktail
+tags: [vodka, ginger, highball, no-shaker]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: vodka, quantity: 1.5, unit: oz }
+      - { name: ginger beer, quantity: 4, unit: oz, note: "well chilled" }
+      - { name: lime juice, quantity: 2, unit: tsp, note: "freshly squeezed" }
+      - { name: ice }
+      - { name: lime slice, quantity: 1, note: "to garnish" }
+steps:
+  - "Fill a copper mug or rocks glass with ice."
+  - "Pour in the vodka and top with the ginger beer."
+  - "Add the lime juice and stir gently, just enough to mix without losing the fizz."
+  - "Garnish with the lime slice."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/moscow-mule/
+updated: 2027-01-01

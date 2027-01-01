@@ -1,0 +1,23 @@
+title: Piña Colada
+summary: "White rum, coconut cream and pineapple juice, blended with ice until smooth."
+cuisine: puerto-rican
+course: cocktail
+tags: [rum, coconut, pineapple, blended]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: white rum, quantity: 1.75, unit: oz }
+      - { name: coconut cream, quantity: 1, unit: oz }
+      - { name: pineapple juice, quantity: 1.75, unit: oz, note: "preferably fresh" }
+      - { name: ice, quantity: 1, unit: cup }
+      - { name: pineapple slice and cocktail cherry, note: "to garnish" }
+steps:
+  - "Blend the rum, coconut cream, pineapple juice and ice until smooth."
+  - "Pour into a large chilled glass."
+  - "Garnish with the pineapple and cherry and serve with a straw. If it tastes too sweet, a few drops of lime juice balance it."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/pina-colada/
+updated: 2027-01-01

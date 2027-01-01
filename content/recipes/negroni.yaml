@@ -1,0 +1,23 @@
+title: Negroni
+summary: "Equal parts gin, Campari and sweet vermouth. Bitter, bold and easy to remember."
+cuisine: italian
+course: cocktail
+tags: [gin, campari, vermouth, aperitif, no-shaker]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: gin, quantity: 1, unit: oz }
+      - { name: Campari, quantity: 1, unit: oz }
+      - { name: sweet red vermouth, quantity: 1, unit: oz }
+      - { name: ice }
+      - { name: orange slice, quantity: 0.5, note: "to garnish" }
+steps:
+  - "Fill a chilled old fashioned glass with ice."
+  - "Pour in the gin, Campari and vermouth and stir gently until cold."
+  - "Garnish with the half orange slice."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/negroni/
+updated: 2027-01-01

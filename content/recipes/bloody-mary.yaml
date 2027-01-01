@@ -1,0 +1,27 @@
+title: Bloody Mary
+summary: "Vodka and tomato juice sharpened with lemon, Worcestershire and as much Tabasco as you like."
+course: cocktail
+tags: [vodka, tomato, brunch, savory]
+diet: [dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: vodka, quantity: 1.5, unit: oz }
+      - { name: tomato juice, quantity: 3, unit: oz }
+      - { name: lemon juice, quantity: 0.5, unit: oz, note: "freshly squeezed" }
+      - { name: Worcestershire sauce, quantity: 2, unit: dashes, note: "contains fish" }
+      - { name: Tabasco, note: "to taste" }
+      - { name: celery salt, note: "to taste" }
+      - { name: black pepper, note: "to taste" }
+      - { name: ice }
+      - { name: celery stalk and lemon wedge, note: "to garnish, optional" }
+steps:
+  - "Gently stir the vodka, tomato juice, lemon juice, Worcestershire, Tabasco, celery salt and pepper with ice in a mixing glass."
+  - "Taste and adjust the heat and seasoning."
+  - "Strain into a rocks glass, or pour over fresh ice in a highball glass."
+  - "Garnish with the celery and lemon."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/bloody-mary/
+updated: 2027-01-01

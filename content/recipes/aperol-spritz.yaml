@@ -1,0 +1,23 @@
+title: Aperol Spritz
+summary: "Prosecco, Aperol and a splash of soda over ice. Bittersweet, light and made for early evening."
+cuisine: italian
+course: cocktail
+tags: [aperol, sparkling, aperitif, no-shaker]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: prosecco, quantity: 3, unit: oz, note: "chilled" }
+      - { name: Aperol, quantity: 2, unit: oz }
+      - { name: soda water, note: "a splash" }
+      - { name: ice }
+      - { name: orange slice, quantity: 1, note: "to garnish" }
+steps:
+  - "Fill a large wine glass with ice."
+  - "Pour in the prosecco, then the Aperol, then a splash of soda."
+  - "Stir gently and tuck in the orange slice."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/spritz/
+updated: 2027-01-01

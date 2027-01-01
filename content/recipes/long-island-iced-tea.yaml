@@ -1,0 +1,28 @@
+title: Long Island Iced Tea
+summary: "Five spirits, lemon and a splash of cola. It looks like iced tea and is much stronger."
+cuisine: american
+course: cocktail
+tags: [vodka, rum, gin, tequila, highball, no-shaker]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: vodka, quantity: 0.5, unit: oz }
+      - { name: tequila, quantity: 0.5, unit: oz }
+      - { name: white rum, quantity: 0.5, unit: oz }
+      - { name: gin, quantity: 0.5, unit: oz }
+      - { name: Cointreau, quantity: 0.5, unit: oz }
+      - { name: lemon juice, quantity: 0.75, unit: oz, note: "freshly squeezed" }
+      - { name: simple syrup, quantity: 1, unit: oz }
+      - { name: cola, note: "to top" }
+      - { name: ice }
+      - { name: lemon slice, quantity: 1, note: "to garnish, optional" }
+steps:
+  - "Fill a highball glass with ice."
+  - "Add the vodka, tequila, rum, gin, Cointreau, lemon juice and syrup."
+  - "Top with cola, stir gently and garnish with the lemon slice."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/long-island-iced-tea/
+updated: 2027-01-01

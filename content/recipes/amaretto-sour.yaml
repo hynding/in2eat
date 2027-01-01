@@ -1,0 +1,24 @@
+title: Amaretto Sour
+summary: "Jeffrey Morgenthaler's version: amaretto and lemon given backbone by strong bourbon and a silky egg white foam."
+course: cocktail
+tags: [amaretto, whiskey, citrus, shaken]
+diet: [vegetarian, gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: amaretto, quantity: 1.5, unit: oz, note: "may contain almonds" }
+      - { name: cask-proof bourbon, quantity: 0.75, unit: oz }
+      - { name: lemon juice, quantity: 1, unit: oz, note: "freshly squeezed" }
+      - { name: rich simple syrup, quantity: 1, unit: tsp, note: "2 parts sugar to 1 part water" }
+      - { name: egg white, quantity: 0.5, unit: oz, note: "lightly beaten" }
+      - { name: ice }
+      - { name: lemon twist and brandied cherry, note: "to garnish" }
+steps:
+  - "Shake the amaretto, bourbon, lemon juice, syrup and egg white hard with ice until foamy."
+  - "Strain over fresh ice in an old fashioned glass."
+  - "Garnish with the lemon twist and cherry. Raw egg carries a small food-safety risk, so use pasteurized egg white if that matters to you."
+source:
+  name: Jeffrey Morgenthaler, via Punch
+  url: https://punchdrink.com/recipes/jeffrey-morgenthalers-amaretto-sour/
+updated: 2027-01-01
