@@ -1,0 +1,24 @@
+title: Espresso Martini
+summary: "Vodka, coffee liqueur and a fresh shot of espresso, shaken to a creamy foam."
+course: cocktail
+tags: [vodka, coffee, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: vodka, quantity: 1.75, unit: oz }
+      - { name: coffee liqueur, quantity: 1, unit: oz, note: "such as Kahlúa" }
+      - { name: simple syrup, quantity: 2, unit: tsp }
+      - { name: espresso, quantity: 1, unit: shot, note: "strong and freshly pulled" }
+      - { name: ice }
+      - { name: coffee beans, quantity: 3, note: "to garnish" }
+steps:
+  - "Pull the espresso and let it cool for a minute so it doesn't melt all the ice."
+  - "Shake the espresso, vodka, coffee liqueur and syrup very hard with plenty of ice. The shaking makes the foam."
+  - "Strain straight away into a chilled cocktail glass."
+  - "Float the coffee beans on top."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/espresso-martini/
+updated: 2027-01-01

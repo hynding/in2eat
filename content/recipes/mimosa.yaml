@@ -1,0 +1,20 @@
+title: Mimosa
+summary: "Equal parts fresh orange juice and sparkling wine. Brunch in a flute."
+course: cocktail
+tags: [sparkling, orange, brunch, no-shaker]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 3, cook: 0 }
+ingredients:
+  - items:
+      - { name: orange juice, quantity: 2.5, unit: oz, note: "freshly squeezed and chilled" }
+      - { name: prosecco or other dry sparkling wine, quantity: 2.5, unit: oz, note: "well chilled" }
+      - { name: orange twist, quantity: 1, note: "to garnish, optional" }
+steps:
+  - "Pour the orange juice into a flute."
+  - "Slowly add the sparkling wine and stir gently."
+  - "Garnish with the orange twist."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/mimosa/
+updated: 2027-01-01

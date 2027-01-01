@@ -1,4 +1,5 @@
 import type { Recipe } from "@in2eat/content-schema";
+import { pluralize } from "../../../shared/lib/format";
 import { formatQuantity } from "./quantity";
 import { totalMinutes } from "./time";
 
@@ -19,7 +20,7 @@ export function recipeJsonLd(recipe: Recipe, url: string, imageUrl?: string): Re
     ...(recipe.cuisine && { recipeCuisine: capitalize(recipe.cuisine) }),
     recipeCategory: capitalize(recipe.course),
     keywords: recipe.tags.join(", "),
-    recipeYield: `${recipe.servings} servings`,
+    recipeYield: pluralize(recipe.servings, "serving"),
     prepTime: duration(recipe.time.prep),
     cookTime: duration(recipe.time.cook),
     totalTime: duration(totalMinutes(recipe.time)),

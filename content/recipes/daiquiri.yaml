@@ -1,0 +1,22 @@
+title: Daiquiri
+summary: "White rum, lime and sugar, shaken and served up. The crisp original, not the frozen one."
+cuisine: cuban
+course: cocktail
+tags: [rum, citrus, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: white rum, quantity: 2, unit: oz }
+      - { name: lime juice, quantity: 0.75, unit: oz, note: "freshly squeezed" }
+      - { name: superfine sugar, quantity: 2, unit: tsp }
+      - { name: ice }
+steps:
+  - "Stir the rum, lime juice and sugar together in a shaker until the sugar dissolves."
+  - "Add ice and shake hard."
+  - "Strain into a chilled cocktail glass."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/daiquiri/
+updated: 2027-01-01

@@ -1,0 +1,22 @@
+title: Gimlet
+summary: "Gin, fresh lime and simple syrup, shaken until ice cold. Sharp, clean and quick."
+course: cocktail
+tags: [gin, citrus, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: gin, quantity: 2, unit: oz }
+      - { name: lime juice, quantity: 0.75, unit: oz, note: "freshly squeezed" }
+      - { name: simple syrup, quantity: 0.75, unit: oz, note: "equal parts sugar and water" }
+      - { name: ice }
+      - { name: lime wheel, quantity: 1, note: "to garnish" }
+steps:
+  - "Shake the gin, lime juice and syrup with ice until well chilled."
+  - "Strain into a chilled coupe or cocktail glass."
+  - "Garnish with the lime wheel."
+source:
+  name: Punch
+  url: https://punchdrink.com/recipes/gimlet/
+updated: 2027-01-01

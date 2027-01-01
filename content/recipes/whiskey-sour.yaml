@@ -1,0 +1,25 @@
+title: Whiskey Sour
+summary: "Bourbon, lemon and sugar in balance, with an optional egg white for a soft foam."
+cuisine: american
+course: cocktail
+tags: [whiskey, citrus, shaken]
+diet: [vegetarian, gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: bourbon, quantity: 1.5, unit: oz }
+      - { name: lemon juice, quantity: 0.75, unit: oz, note: "freshly squeezed" }
+      - { name: simple syrup, quantity: 0.75, unit: oz }
+      - { name: egg white, note: "a few drops, optional" }
+      - { name: ice }
+      - { name: orange slice, quantity: 0.5, note: "to garnish" }
+      - { name: maraschino cherry, quantity: 1, note: "to garnish" }
+steps:
+  - "Shake the bourbon, lemon juice and syrup with ice. If using egg white, add it too and shake a little harder to build the foam."
+  - "Strain into a chilled glass, or into an old fashioned glass filled with ice."
+  - "Garnish with the orange and cherry. Raw egg carries a small food-safety risk, so use pasteurized egg white or leave it out if that matters to you."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/whiskey-sour/
+updated: 2027-01-01

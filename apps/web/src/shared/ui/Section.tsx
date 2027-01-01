@@ -3,14 +3,16 @@ import styles from "./Section.module.css";
 
 interface SectionProps {
   readonly title: string;
+  /** Anchor for links that jump straight to this section. */
+  readonly id?: string;
   readonly moreHref?: string;
   readonly moreLabel?: string;
   readonly children: React.ReactNode;
 }
 
-export function Section({ title, moreHref, moreLabel = "See all", children }: SectionProps) {
+export function Section({ title, id, moreHref, moreLabel = "See all", children }: SectionProps) {
   return (
-    <section className={styles.section}>
+    <section id={id} className={styles.section}>
       <div className={styles.heading}>
         <h2 className={styles.title}>{title}</h2>
         {moreHref && <Link href={moreHref} className={styles.more}>{moreLabel}</Link>}

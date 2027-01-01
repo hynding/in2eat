@@ -1,0 +1,22 @@
+title: Dry Martini
+summary: "Gin and a little dry vermouth, stirred until silky and finished with lemon or an olive."
+course: cocktail
+tags: [gin, stirred, vermouth]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: gin, quantity: 2, unit: oz }
+      - { name: dry vermouth, quantity: 2, unit: tsp }
+      - { name: ice }
+      - { name: lemon peel or green olives, note: "to garnish" }
+steps:
+  - "Chill a martini glass."
+  - "Stir the gin and vermouth in a mixing glass full of ice for about 30 seconds, until very cold."
+  - "Strain into the chilled glass."
+  - "Squeeze the lemon peel over the surface to release its oils, or drop in the olives."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/dry-martini/
+updated: 2027-01-01

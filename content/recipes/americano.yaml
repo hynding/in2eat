@@ -1,0 +1,24 @@
+title: Americano
+summary: "Campari, sweet vermouth and soda. The Negroni's lighter, longer relative."
+cuisine: italian
+course: cocktail
+tags: [campari, vermouth, aperitif, no-shaker]
+diet: [gluten-free, dairy-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: Campari, quantity: 1, unit: oz }
+      - { name: sweet red vermouth, quantity: 1, unit: oz }
+      - { name: soda water, note: "a splash" }
+      - { name: ice }
+      - { name: orange slice, quantity: 0.5, note: "to garnish" }
+      - { name: lemon peel, quantity: 1, note: "to garnish" }
+steps:
+  - "Fill an old fashioned glass with ice."
+  - "Pour in the Campari and vermouth and add a splash of soda."
+  - "Stir gently and garnish with the orange and lemon peel."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/americano/
+updated: 2027-01-01

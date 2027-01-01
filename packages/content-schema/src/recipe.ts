@@ -5,7 +5,7 @@ export const Diet = z.enum([
   "vegetarian", "vegan", "pescatarian", "gluten-free", "dairy-free", "nut-free", "halal", "kosher",
 ]);
 
-export const Course = z.enum(["breakfast", "starter", "main", "side", "dessert", "snack", "drink", "sauce"]);
+export const Course = z.enum(["breakfast", "starter", "main", "side", "dessert", "snack", "drink", "cocktail", "sauce"]);
 
 export const Ingredient = z.object({
   name: z.string().trim().min(1),

@@ -11,7 +11,7 @@ export const entryTemplates: Readonly<Record<CollectionName, string>> = {
   recipes: `title: My recipe
 summary: One or two sentences that make someone want to cook it.
 cuisine: italian            # optional
-course: main                # breakfast, starter, main, side, dessert, snack, drink, sauce
+course: main                # breakfast, starter, main, side, dessert, snack, drink, cocktail, sauce
 diet: [vegetarian]          # vegetarian, vegan, pescatarian, gluten-free, dairy-free, nut-free, halal, kosher
 tags: [quick]
 servings: 4

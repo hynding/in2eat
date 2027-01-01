@@ -2,6 +2,12 @@
   display: grid;
   gap: var(--space-md);
   margin-block: var(--space-2xl);
+  /* Keeps the heading clear of the sticky site header when jumped to. */
+  scroll-margin-block-start: 9rem;
+}
+
+@media (min-width: 48rem) {
+  .section { scroll-margin-block-start: 6rem; }
 }
 
 .heading {
