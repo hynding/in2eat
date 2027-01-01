@@ -56,6 +56,14 @@ describe("settings", () => {
     expect((await read(ada.jwt))?.theme).toBe("garden");
   });
 
+  it("goes with its account when the account is deleted", async () => {
+    const visitor = await register();
+    await save(visitor.jwt, settings("2027-01-02T10:00:00.000Z"));
+    succeeded("deleteAccount", await call("deleteAccount", { jwt: visitor.jwt, body: { password: visitor.password } }));
+    const again = await register(visitor);
+    expect(await read(again.jwt)).toBeNull();
+  });
+
   it("answers 403 with no credential", async () => {
     refused(403, await call("settings"));
     refused(403, await call("saveSettings", { body: { data: settings("2027-01-06T10:00:00.000Z") } }));
