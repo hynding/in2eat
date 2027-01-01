@@ -1,0 +1,23 @@
+title: Cosmopolitan
+summary: "Citrus vodka, orange liqueur, lime and cranberry, shaken until pink and frosty."
+course: cocktail
+tags: [vodka, cranberry, citrus, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: citrus vodka, quantity: 1.33, unit: oz }
+      - { name: Cointreau, quantity: 0.5, unit: oz }
+      - { name: lime juice, quantity: 0.5, unit: oz, note: "freshly squeezed" }
+      - { name: cranberry juice, quantity: 1, unit: oz }
+      - { name: ice }
+      - { name: lemon twist, quantity: 1, note: "to garnish" }
+steps:
+  - "Shake the vodka, Cointreau, lime juice and cranberry juice with ice until well chilled."
+  - "Strain into a large chilled cocktail glass."
+  - "Garnish with the lemon twist."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/cosmopolitan/
+updated: 2027-01-01

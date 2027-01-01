@@ -1,0 +1,25 @@
+title: Mai Tai
+summary: "Two rums, orange curaçao, almond syrup and lime. A tiki classic that is tart and nutty rather than sugary."
+course: cocktail
+tags: [rum, tiki, almond, citrus, shaken]
+diet: [vegan, gluten-free]
+servings: 1
+time: { prep: 5, cook: 0 }
+ingredients:
+  - items:
+      - { name: amber Jamaican rum, quantity: 1, unit: oz }
+      - { name: Martinique molasses rum, quantity: 1, unit: oz, note: "or another aged, molasses-based rum" }
+      - { name: orange curaçao, quantity: 0.5, unit: oz }
+      - { name: orgeat, quantity: 0.5, unit: oz, note: "almond syrup, contains nuts" }
+      - { name: lime juice, quantity: 1, unit: oz, note: "freshly squeezed" }
+      - { name: simple syrup, quantity: 0.25, unit: oz }
+      - { name: ice }
+      - { name: "pineapple spear, mint and lime peel", note: "to garnish" }
+steps:
+  - "Shake both rums, the curaçao, orgeat, lime juice and syrup with ice."
+  - "Pour into a double rocks glass or a highball glass."
+  - "Garnish with the pineapple, mint and lime peel."
+source:
+  name: IBA official cocktails
+  url: https://iba-world.com/mai-tai/
+updated: 2027-01-01
