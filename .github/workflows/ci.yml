@@ -24,5 +24,7 @@ jobs:
         run: pnpm typecheck
       - name: Test
         run: pnpm test
+      - name: API conformance (against the mock API)
+        run: pnpm conformance
       - name: Static build
         run: pnpm --filter @in2eat/web build

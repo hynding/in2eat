@@ -10,7 +10,9 @@
     "dev": "pnpm -r --filter=./packages/* build && pnpm --filter @in2eat/web dev",
     "validate:content": "pnpm --filter @in2eat/content-schema build && node packages/content-schema/dist/cli.js content",
     "test": "vitest run",
-    "typecheck": "pnpm -r typecheck"
+    "typecheck": "pnpm -r typecheck",
+    "conformance": "node conformance/run.mjs",
+    "mock-api": "pnpm -r --filter @in2eat/api-contract --filter @in2eat/api-mock build && node packages/api-mock/dist/cli.js"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

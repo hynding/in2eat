@@ -1,0 +1,25 @@
+{
+  "name": "@in2eat/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@in2eat/api-contract": "workspace:*",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@in2eat/api-mock": "workspace:*"
+  }
+}
